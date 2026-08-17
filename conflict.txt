@@ -1,4 +1,5 @@
 Application Configuration
 Environment: Staging
+Environment: Production
 Port: 8080
 Version: 1.0
